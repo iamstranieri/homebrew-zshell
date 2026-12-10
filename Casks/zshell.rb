@@ -10,4 +10,9 @@ cask "zshell" do
   depends_on arch: :arm64
 
   binary "bin/zshell"
+
+  # The app is ad-hoc signed. Clear Gatekeeper quarantine for this tap install.
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", staged_path.to_s]
+  end
 end
