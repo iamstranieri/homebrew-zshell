@@ -6,7 +6,6 @@ class Zshell < Formula
   license "MIT"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
 
   def install
     libexec.install Dir["*"]
