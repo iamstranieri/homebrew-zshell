@@ -13,6 +13,6 @@ cask "zshell" do
 
   # The app is ad-hoc signed. Clear Gatekeeper quarantine for this tap install.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/ZShell.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}"]
   end
 end
