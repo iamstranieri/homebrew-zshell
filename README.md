@@ -2,6 +2,7 @@
 
 ```bash
 brew tap iamstranieri/zshell
+brew trust iamstranieri/zshell
 brew install --cask iamstranieri/zshell/zshell
 ```
 
