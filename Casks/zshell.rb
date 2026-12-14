@@ -1,6 +1,6 @@
 cask "zshell" do
-  version "0.4.0"
-  sha256 "fca374db23d43f39766ab531cc825e90d994878634cb000341927c8808f8f463"
+  version "0.5.0"
+  sha256 "dd93f422907947e6183d6bf60bb59c6c31b84d9d28416a6ec6eb9320034ca371"
 
   url "https://github.com/iamstranieri/zshell/releases/download/v#{version}/zshell-#{version}-macos-arm64.tar.gz"
   name "ZShell"
