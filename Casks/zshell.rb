@@ -9,6 +9,7 @@ cask "zshell" do
 
   depends_on arch: :arm64
 
+  app "ZShell.app"
   binary "bin/zshell"
 
   # The app is ad-hoc signed. Clear Gatekeeper quarantine for this tap install.

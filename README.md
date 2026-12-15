@@ -6,7 +6,7 @@ brew trust iamstranieri/zshell
 brew install --cask iamstranieri/zshell/zshell
 ```
 
-Requires macOS 13 or newer on Apple Silicon. The cask installs a self-contained app and CLI tarball, so no Node.js or Xcode Command Line Tools are needed. The app is ad-hoc signed, so the cask clears the quarantine attribute during install.
+Requires macOS 13 or newer on Apple Silicon. The cask installs ZShell.app into /Applications and links the zshell CLI, so no Node.js or Xcode Command Line Tools are needed. The app is ad-hoc signed, so the cask clears the quarantine attribute during install.
 
 The cask ships ZShell 0.5.0 with the SSH Vault widget, full-config workspaces, incident rules and the live CLI controls:
 
